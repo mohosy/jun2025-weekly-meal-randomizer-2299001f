@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Meal Randomizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Weekly Meal Randomizer</h1>
+    <p>Write meals (one per line), then generate a week plan.</p>
+
+    <textarea id="meals" rows="8">chicken rice bowl
+pasta pesto
+bean burrito
+salmon + potatoes
+omelette + toast
+beef tacos
+greek salad
+ramen</textarea>
+
+    <div class="buttons">
+      <button id="generate">generate week</button>
+      <button id="reroll">reroll unlocked</button>
+      <button id="save">save</button>
+    </div>
+
+    <ul id="week" class="week"></ul>
+
+    <p id="status">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
